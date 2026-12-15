@@ -1,0 +1,7 @@
+{
+  "sampled_at": "2026-12-01T14:00:00+00:00",
+  "os": {"system": "Windows", "release": "11", "architecture": "AMD64", "logical_cpu_count": 8},
+  "filesystem": {"total_bytes": 1000000000, "free_bytes": 80000000, "free_percent": 8.0, "min_free_percent": 10.0},
+  "selected_services": [{"name": "Spooler", "status": "running"}],
+  "review": ["disk_below_free_space_threshold"]
+}
